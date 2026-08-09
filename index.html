@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ben — Data & AI Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <span class="topbar__mark">BEN</span>
+    <nav class="topbar__nav">
+      <a href="#work">Work</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__readout">
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick"></span>
+        <span class="tick tick--live" id="liveTick"></span>
+      </div>
+      <h1 class="hero__title">Ben</h1>
+      <p class="hero__role">Data &amp; AI Consultant — Junior</p>
+      <p class="hero__lede">
+        I help teams turn raw data into decisions — building models,
+        pipelines, and the occasional dashboard nobody asked for but
+        everybody ends up using.
+      </p>
+
+      <div class="stat-strip">
+        <div class="stat">
+          <span class="stat__value" data-count="3">0</span>
+          <span class="stat__label">years in data / AI</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value" data-count="12">0</span>
+          <span class="stat__label">projects shipped</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value" data-count="1">0</span>
+          <span class="stat__label">good backhand</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <h2 class="section__heading"><span class="section__index">01</span>Work</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Consulting projects</h3>
+          <p>
+            Junior consultant work spanning data pipelines, model
+            evaluation, and client-facing AI proof-of-concepts.
+            (Swap this in for your real case studies whenever you're ready.)
+          </p>
+        </article>
+        <article class="card">
+          <h3>Currently exploring</h3>
+          <p>
+            Applied ML, LLM tooling, and how to make data teams move
+            faster without breaking things.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interests" class="section">
+      <h2 class="section__heading"><span class="section__index">02</span>Off the clock</h2>
+      <div class="interests">
+
+        <article class="interest">
+          <h3>Tennis</h3>
+          <p>On court most weekends. Working on a backhand that finally stopped floating.</p>
+          <a href="https://www.atptour.com" target="_blank" rel="noopener">ATP Tour ↗</a>
+        </article>
+
+        <article class="interest">
+          <h3>Sports cars</h3>
+          <p>Drawn to anything with a good engine note and a driver-first cockpit.</p>
+          <a href="https://www.goodwood.com/motorsport/festival-of-speed/" target="_blank" rel="noopener">Goodwood Festival of Speed ↗</a>
+        </article>
+
+        <article class="interest">
+          <h3>Nature</h3>
+          <p>Trail time is the reset button — hiking, and generally getting outside.</p>
+          <a href="https://www.nationalgeographic.com" target="_blank" rel="noopener">National Geographic ↗</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section section--contact">
+      <h2 class="section__heading"><span class="section__index">03</span>Contact</h2>
+      <p class="contact__lede">Open to conversations about data, AI, or a decent tennis match.</p>
+      <div class="contact__links">
+        <a href="mailto:ben@example.com">ben@example.com</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Ben — Data & AI Consultant</span>
+    <span id="year"></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
